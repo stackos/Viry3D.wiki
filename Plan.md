@@ -1,4 +1,4 @@
-perlin noise.(gen terrain height map)
+[perlin noise](http://libnoise.sourceforge.net/tutorials/tutorial3.html).(gen terrain height map)
 
 3d texture noise.(fog/cloud)
 
